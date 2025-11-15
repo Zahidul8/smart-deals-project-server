@@ -1,0 +1,4 @@
+node_modules
+.env
+smart-deals-project-db-firebase-admin-key.json
+
